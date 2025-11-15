@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+<meta charset="UTF-8" />
+<title>Ēkas pārvaldība</title>
+</head>
+<body>
+<h1>Ēkas pārvaldības sistēma</h1>
+
+
+<div id="login-block">
+<h2>Pieslēgties</h2>
+<input id="username" placeholder="Lietotājvārds" />
+<input id="password" type="password" placeholder="Parole" />
+<button id="login-btn">Ieiet</button>
+<div id="login-error" style="color:red;"></div>
+</div>
+
+
+<div id="app" style="display:none;">
+<p>Loma: <span id="role-label"></span></p>
+<button id="logout-btn">Iziet</button>
+
+
+<h2>Kabīnes</h2>
+<div id="rooms-list"></div>
+
+
+<h2>Līgumi</h2>
+<div id="contracts-list"></div>
+
+
+<h2>Parādi</h2>
+<div id="debts-list"></div>
+
+
+<h2>Finanšu kopsavilkums</h2>
+<div id="finance-summary"></div>
+</div>
+
+
+<script src="app.js"></script>
+</body>
+</html>
